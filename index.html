@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VMG Loan Processor ADE — Prototype</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: #FFFFFF; color: #0A2540; -webkit-font-smoothing: antialiased; }
+    body { min-height: 100vh; display: flex; flex-direction: column; }
+    .header { padding: 32px 48px; border-bottom: 1px solid #E4E7EB; display: flex; align-items: center; gap: 16px; }
+    .header img { height: 36px; }
+    .header-divider { width: 1px; height: 28px; background: #E4E7EB; }
+    .header-tag { font-size: 11px; font-weight: 600; color: #5A6573; letter-spacing: 0.12em; text-transform: uppercase; }
+    .container { flex: 1; max-width: 980px; margin: 0 auto; padding: 56px 32px; width: 100%; }
+    h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .lede { font-size: 15px; color: #5A6573; line-height: 1.6; margin-bottom: 40px; max-width: 720px; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .phase {
+      display: flex; align-items: center; gap: 20px; padding: 20px 24px;
+      background: #FFFFFF; border: 1px solid #E4E7EB; border-radius: 8px;
+      text-decoration: none; color: inherit; transition: all 0.15s ease;
+    }
+    .phase:hover { border-color: #0A2540; box-shadow: 0 2px 8px rgba(10, 37, 64, 0.06); }
+    .phase-number {
+      flex-shrink: 0; width: 44px; height: 44px; border-radius: 8px;
+      background: #0A2540; color: #fff; display: flex; align-items: center; justify-content: center;
+      font-size: 18px; font-weight: 600;
+    }
+    .phase.recommended .phase-number { background: #B8893E; }
+    .phase-content { flex: 1; min-width: 0; }
+    .phase-title { font-size: 15px; font-weight: 600; color: #0A2540; margin-bottom: 4px; }
+    .phase-desc { font-size: 13px; color: #5A6573; line-height: 1.5; }
+    .phase-arrow { flex-shrink: 0; color: #99A3AE; font-size: 18px; }
+    .recommended-badge {
+      display: inline-block; font-size: 10px; font-weight: 600; color: #B8893E;
+      background: #FFF8EB; padding: 2px 8px; border-radius: 3px; margin-left: 8px;
+      letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    .footer {
+      border-top: 1px solid #E4E7EB; padding: 24px 32px;
+      font-size: 12px; color: #99A3AE; text-align: center;
+    }
+    @media (max-width: 640px) {
+      .header { padding: 20px 24px; flex-wrap: wrap; }
+      .container { padding: 32px 20px; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 14px; margin-bottom: 28px; }
+      .phase { padding: 16px; gap: 14px; }
+      .phase-number { width: 36px; height: 36px; font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="https://visionmortgagegroup.com/wp-content/uploads/2025/02/VMG2_GBLK-1500X500px.png" alt="VMG" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+    <span style="display:none;font-size:18px;font-weight:600;color:#0A2540;letter-spacing:-0.02em;">Vision Mortgage Group</span>
+    <div class="header-divider"></div>
+    <span class="header-tag">Loan Processor ADE &nbsp;&bull;&nbsp; Powered by Neuralogic</span>
+  </div>
+
+  <div class="container">
+    <h1>Loan Processor ADE — Live Prototype</h1>
+    <p class="lede">
+      A working demonstration of an Autonomous Digital Employee deployed for Vision Mortgage Group's loan processing operation.
+      Every screen reflects the actual 17-step workflow Scott walked through, with realistic mortgage industry terminology, production-grade data,
+      and explicit manual on/off controls. Built across five progressive phases — start with Phase 5 for the complete experience.
+    </p>
+
+    <div class="grid">
+      <a href="vmg-loan-processor-phase5.html" class="phase recommended">
+        <div class="phase-number">5</div>
+        <div class="phase-content">
+          <div class="phase-title">Phase 5: Presenter Mode &amp; Mobile<span class="recommended-badge">Recommended for Demo</span></div>
+          <div class="phase-desc">12-step guided walkthrough with auto-narration. Fully mobile-responsive. All earlier features included.</div>
+        </div>
+        <div class="phase-arrow">→</div>
+      </a>
+
+      <a href="vmg-loan-processor-phase4.html" class="phase">
+        <div class="phase-number">4</div>
+        <div class="phase-content">
+          <div class="phase-title">Phase 4: Reports, Conditions &amp; Audit Trail</div>
+          <div class="phase-desc">Executive analytics with productivity by LO, exception breakdown, funding forecast. PTD/PTC condition pipeline. Audit-grade event log.</div>
+        </div>
+        <div class="phase-arrow">→</div>
+      </a>
+
+      <a href="vmg-loan-processor-phase3.html" class="phase">
+        <div class="phase-number">3</div>
+        <div class="phase-content">
+          <div class="phase-title">Phase 3: Document Intake, Comms &amp; Demo Triggers</div>
+          <div class="phase-desc">53 documents with classification confidence and held-for-review reasons. Threaded borrower communications including Spanish-language. Manual event triggers.</div>
+        </div>
+        <div class="phase-arrow">→</div>
+      </a>
+
+      <a href="vmg-loan-processor-phase2.html" class="phase">
+        <div class="phase-number">2</div>
+        <div class="phase-content">
+          <div class="phase-title">Phase 2: Realistic Timing &amp; Workflow Detail</div>
+          <div class="phase-desc">Per-step SLA targets and ADE durations vs. human baselines. Multi-loan stories (Patel, Hoang, Okafor, MacAllister). Income calc, DTI, asset, third-party detail panels.</div>
+        </div>
+        <div class="phase-arrow">→</div>
+      </a>
+
+      <a href="vmg-loan-processor-phase1.html" class="phase">
+        <div class="phase-number">1</div>
+        <div class="phase-content">
+          <div class="phase-title">Phase 1: Pipeline Command Center</div>
+          <div class="phase-desc">Core operating dashboard with live activity stream, working master automation toggles, and the 17-step loan drill-down.</div>
+        </div>
+        <div class="phase-arrow">→</div>
+      </a>
+    </div>
+  </div>
+
+  <div class="footer">
+    Vision Mortgage Group, a division of Alameda Mortgage Corporation (NMLS #271603) &nbsp;·&nbsp; Powered by Neuralogic
+  </div>
+</body>
+</html>
